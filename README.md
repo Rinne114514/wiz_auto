@@ -64,6 +64,7 @@
 - 任何有 menu 鈕的畫面都可以開始
 
 ## 4. 手機版（AutoJs6）
+- 給一般玩家的安裝與操作說明：`手機版使用說明.md`
 - 原始碼在 `mobile\`（main.js、project.json、icon.png、cards.json），說明見 `mobile\README_手機版.md`
 - `安裝手機版到5585.cmd`／`安裝手機版到模擬器.cmd`：用 `tools\push_mobile.py` 把程式、卡片圖、按鈕圖推到模擬器的 AutoJs6
 - 在 AutoJs6 打包 APK：只勾 arm64-v8a，函式庫勾 OpenCV（和 MLKit OCR），APK 約 51 MB；少於 40 MB 表示函式庫沒勾到
