@@ -63,6 +63,13 @@
 - 流程：menu → 商店 → 喵蓮社 → 販售卡片 → 點最左上角 → 販賣 → 是 → OK，重複到清單清空
 - 任何有 menu 鈕的畫面都可以開始
 
+## 4. 手機版（AutoJs6）
+- 原始碼在 `mobile\`（main.js、project.json、icon.png、cards.json），說明見 `mobile\README_手機版.md`
+- `安裝手機版到5585.cmd`／`安裝手機版到模擬器.cmd`：用 `tools\push_mobile.py` 把程式、卡片圖、按鈕圖推到模擬器的 AutoJs6
+- 在 AutoJs6 打包 APK：只勾 arm64-v8a，函式庫勾 OpenCV（和 MLKit OCR），APK 約 51 MB；少於 40 MB 表示函式庫沒勾到
+- APK 版不使用文字辨識（打包後無法呼叫 OCR），頁數用 `assets\page_digit_*.png` 圖片比對讀取
+- 懸浮窗：按住上方文字可拖曳，拖到螢幕最底下放開即關閉，回到 App 會再出現；長按「■停止」可測試讀頁數
+
 ## 調整
 - `skill_order`：施放順序，例如 `[3, 1]` = 只放第 3、第 1 張卡
 - `glow_threshold`：發光判定門檻。若誤判，執行 `python tools\check_glow.py` 看 5 張卡的實際數值再調整

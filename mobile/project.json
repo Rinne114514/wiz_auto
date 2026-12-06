@@ -1,0 +1,15 @@
+{
+  "name": "黑貓維茲禮物盒助手",
+  "main": "main.js",
+  "packageName": "com.wizauto.giftbox",
+  "versionName": "1.3.13",
+  "versionCode": 15,
+  "ignore": [
+    "build",
+    "README_手機版.md"
+  ],
+  "launchConfig": {
+    "hideLogs": true
+  },
+  "icon": "icon.png"
+}

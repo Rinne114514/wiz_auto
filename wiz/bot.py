@@ -372,7 +372,7 @@ class WizBot:
 
     PAGE_COUNTER = (540, 1580)          # 下方頁數「1/448」，點擊可開啟分頁移動
     DRUM_X = (410, 545, 680)            # 分頁移動滾輪：百位、十位、個位
-    DRUM_UP_Y, DRUM_MID_Y, DRUM_DOWN_Y = 790, 890, 1005
+    DRUM_UP_Y, DRUM_MID_Y, DRUM_DOWN_Y = 765, 890, 1030
 
     def read_page_number(self):
         """用 OCR 讀下方頁數「123/483」中的目前頁數，讀不到回傳 None"""
