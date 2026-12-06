@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+wiz.log
+dist/
+stuck_imgs/
+screens/
+圖鑑/
+card/_lowres/
+Screenshot_*.png

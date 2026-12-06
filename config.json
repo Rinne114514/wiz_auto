@@ -1,0 +1,191 @@
+{
+    "_說明": "以 _ 開頭的欄位只是註解，詳細說明見 README.md",
+    "adb_path": "auto",
+    "serial": "127.0.0.1:5585",
+    "package": "",
+    "_package": "繁中版套件名稱（目前用不到，可留空）",
+    "skill_order": [
+        1,
+        2,
+        3,
+        4,
+        5
+    ],
+    "_skill_order": "技能施放優先順序（卡片位置 1~5，由左到右）；不想放的卡就從清單拿掉",
+    "card_boxes": [
+        [
+            0.042,
+            0.443,
+            0.215,
+            0.56
+        ],
+        [
+            0.227,
+            0.443,
+            0.4,
+            0.56
+        ],
+        [
+            0.414,
+            0.443,
+            0.585,
+            0.56
+        ],
+        [
+            0.6,
+            0.443,
+            0.773,
+            0.56
+        ],
+        [
+            0.785,
+            0.443,
+            0.958,
+            0.56
+        ]
+    ],
+    "_card_boxes": "5 張卡範圍（比例座標），已依 1080x1920 截圖設定",
+    "glow_hsv": [
+        [
+            20,
+            80,
+            200
+        ],
+        [
+            45,
+            255,
+            255
+        ]
+    ],
+    "glow_threshold": 0.25,
+    "_glow": "卡片左邊框亮黃色比例 ≥ glow_threshold 視為發光（技能可放）；用 tools\\\\check_glow.py 查看實際數值",
+    "skill_retry_seconds": 20,
+    "after_skill_delay": 2.0,
+    "battle_end_seconds": 30,
+    "_battle_end_seconds": "超過幾秒沒看到戰鬥畫面就判定戰鬥結束、停止腳本",
+    "gift_targets": [
+        {
+            "rank": "S",
+            "name": "伶俐的副官 路特威希",
+            "count": 0
+        },
+        {
+            "rank": "S",
+            "name": "毒舌魔導士 艾絲特爾",
+            "count": 0
+        },
+        {
+            "rank": "S",
+            "name": "凜騎士 雅妮茉涅",
+            "count": 0
+        },
+        {
+            "rank": "S",
+            "name": "雙劍士 羅貝爾特",
+            "count": 0
+        },
+        {
+            "rank": "S",
+            "name": "飄盪於時空縫隙者 歐爾荷",
+            "count": 0
+        },
+        {
+            "rank": "A",
+            "name": "戰地諜影 伊薩維利",
+            "count": 0
+        },
+        {
+            "rank": "A",
+            "name": "死神實習生 莉碧",
+            "count": 0
+        },
+        {
+            "rank": "A",
+            "name": "蕾之花魁 玉菊",
+            "count": 0
+        },
+        {
+            "rank": "A",
+            "name": "鐵爪使者 夏米亞",
+            "count": 0
+        },
+        {
+            "rank": "A",
+            "name": "仰望夜空的少女 索拉娜",
+            "count": 0
+        },
+        {
+            "rank": "A",
+            "name": "純真無瑕 莎倫",
+            "count": 0
+        },
+        {
+            "rank": "A",
+            "name": "魔眼使者 撒利耶爾",
+            "count": 0
+        },
+        {
+            "rank": "A",
+            "name": "大劍傭兵 巴爾布洛",
+            "count": 0
+        },
+        {
+            "rank": "A",
+            "name": "拳法家 大蛇",
+            "count": 0
+        },
+        {
+            "rank": "A",
+            "name": "醒來的公主 塞西莉亞",
+            "count": 0
+        }
+    ],
+    "_gift_targets": "用 禮物盒.cmd --list 時依此清單領取；平常直接執行 禮物盒.cmd 會請你輸入",
+    "name_match_ratio": 0.8,
+    "debug_ocr": false,
+    "base_width": 720,
+    "match_threshold": 0.85,
+    "loop_interval": 0.5,
+    "random_delay": 0.3,
+    "rank_threshold": 0.7,
+    "icon_threshold": 0.75,
+    "gift_match": "icon+text",
+    "_gift_match": "卡片辨識方式：icon+text = 圖示比對，分數接近門檻時再用 OCR 讀名稱確認（建議）；icon = 只用圖示；text = 只用 OCR 讀名稱（較慢、容易讀錯字）",
+    "text_confirm_min": 0.65,
+    "near_miss": 0.65,
+    "_near_miss": "圖示分數低於 0.65 直接忽略：不做 OCR 確認、不存疑似截圖",
+    "_icon": "card\\\\ 資料夾放卡片圖示（檔名=卡名），輸入的名稱對到圖示就用圖示比對，否則用 OCR",
+    "page_delay": 1.0,
+    "_adb_path": "auto = 優先使用藍疊/MSI App Player 的 HD-Adb，找不到再用 adb\\\\adb.exe；也可填完整路徑",
+    "tap_mode": "swipe",
+    "claim_timeout": 10,
+    "_claim_timeout": "按下領取後最多等幾秒讓清單更新（遊戲顯示「連線中」時需要等）",
+    "gift_gui_selection": {
+        "伶俐的副官 路特威希": 0,
+        "毒舌魔導士 艾絲特爾": 0,
+        "凜騎士 雅妮茉涅": 0,
+        "雙劍士 羅貝爾特": 0,
+        "飄盪於時空縫隙者 歐爾荷": 0,
+        "戰地諜影 伊薩維利": 0,
+        "死神實習生 莉碧": 0,
+        "蕾之花魁 玉菊": 0,
+        "鐵爪使者 夏米亞": 0,
+        "仰望夜空的少女 索拉娜": 0,
+        "純真無瑕 莎倫": 0,
+        "魔眼使者 撒利耶爾": 0,
+        "大劍傭兵 巴爾布洛": 0,
+        "拳法家 大蛇": 0,
+        "醒來的公主 塞西莉亞": 0
+    },
+    "max_sell": 999,
+    "sell_poll": 0.05,
+    "sell_retap": 0.5,
+    "sell_empty_after": 3.0,
+    "_sell_fast": "快速販售：sell_poll = 截圖間隔；sell_retap = 同一按鈕重點間隔；sell_empty_after = 點卡片後幾秒沒反應就當作清空。賣卡出錯時把 sell_retap 調大（例如 0.8）",
+    "_sell": "販售：固定點清單最左上角那張，直到清單清空；max_sell = 單次最多賣幾張",
+    "auto_sell_after_gift": true,
+    "auto_sell_when_full": true,
+    "page_jump_delay": 0.8,
+    "_auto_sell_when_full": "領取時背包滿：true = 去喵蓮社賣光後回到原頁繼續；false = 停止領取",
+    "gift_start_from_first": false
+}
